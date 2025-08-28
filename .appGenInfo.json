@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Fri Aug 01 2025 14:55:55 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://parkerds4vm:8001/sap/opu/odata/sap/ZPTP_C_DEMAND_PLAN_SERVCB",
+    "appName": "zdemandplan",
+    "appTitle": "Demand Planning",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "com.parker",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.2",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZPTP_C_DEMAND_PLAN_CDS"
+      }
+    ],
+    "launchText": "In order to launch the generated app, simply run the following from the generated app root folder:\n\n```\n    npm start\n```"
+  }
+}
